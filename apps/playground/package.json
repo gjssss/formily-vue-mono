@@ -1,5 +1,8 @@
 {
-  "name": "@formily-vue-mono/playground",
+  "name": "playground",
   "version": "0.0.1",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "@formily-djd/designer": "workspace:*"
+  }
 }

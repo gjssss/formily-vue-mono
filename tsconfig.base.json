@@ -16,6 +16,6 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@formily-vue-mono/source"]
+    "customConditions": ["@formily-djd/source"]
   }
 }

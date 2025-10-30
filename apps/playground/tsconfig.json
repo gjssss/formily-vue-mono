@@ -4,6 +4,9 @@
   "include": [],
   "references": [
     {
+      "path": "../../packages/designer"
+    },
+    {
       "path": "./tsconfig.app.json"
     }
   ]

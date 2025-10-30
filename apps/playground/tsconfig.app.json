@@ -27,5 +27,10 @@
     "src/**/*.jsx",
     "src/**/*.ts",
     "src/**/*.vue"
+  ],
+  "references": [
+    {
+      "path": "../../packages/designer/tsconfig.lib.json"
+    }
   ]
 }

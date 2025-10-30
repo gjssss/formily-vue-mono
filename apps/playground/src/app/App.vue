@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import NxWelcome from './NxWelcome.vue';
+import { Button } from '@formily-djd/designer';
 </script>
 
 <template>
-  <NxWelcome title="@formily-vue-mono/playground" />
+  <Button />
 </template>
 

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__nx-mcp__*",
+      "Bash(nx show project:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "nx-mcp"
+  ]
+}
