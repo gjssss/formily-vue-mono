@@ -30,6 +30,12 @@
   ],
   "references": [
     {
+      "path": "../../packages/component/tsconfig.lib.json"
+    },
+    {
+      "path": "../../packages/designer-form/tsconfig.lib.json"
+    },
+    {
       "path": "../../packages/designer/tsconfig.lib.json"
     }
   ]

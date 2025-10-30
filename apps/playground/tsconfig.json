@@ -4,6 +4,12 @@
   "include": [],
   "references": [
     {
+      "path": "../../packages/component"
+    },
+    {
+      "path": "../../packages/designer-form"
+    },
+    {
       "path": "../../packages/designer"
     },
     {

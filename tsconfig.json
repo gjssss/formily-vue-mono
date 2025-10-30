@@ -8,6 +8,12 @@
     },
     {
       "path": "./packages/designer"
+    },
+    {
+      "path": "./packages/designer-form"
+    },
+    {
+      "path": "./packages/component"
     }
   ]
 }

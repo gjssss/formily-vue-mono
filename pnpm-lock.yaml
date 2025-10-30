@@ -114,11 +114,25 @@ importers:
 
   apps/playground:
     dependencies:
+      '@formily-djd/component':
+        specifier: workspace:*
+        version: link:../../packages/component
       '@formily-djd/designer':
         specifier: workspace:*
         version: link:../../packages/designer
+      '@formily-djd/designer-form':
+        specifier: workspace:*
+        version: link:../../packages/designer-form
 
-  packages/designer: {}
+  packages/component: {}
+
+  packages/designer:
+    dependencies:
+      '@formily-djd/designer-form':
+        specifier: workspace:*
+        version: link:../designer-form
+
+  packages/designer-form: {}
 
 packages:
 

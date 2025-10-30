@@ -3,6 +3,8 @@
   "version": "0.0.1",
   "private": true,
   "dependencies": {
-    "@formily-djd/designer": "workspace:*"
+    "@formily-djd/designer": "workspace:*",
+    "@formily-djd/designer-form": "workspace:*",
+    "@formily-djd/component": "workspace:*"
   }
 }

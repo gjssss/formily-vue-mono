@@ -4,6 +4,9 @@
   "include": [],
   "references": [
     {
+      "path": "../designer-form"
+    },
+    {
       "path": "./tsconfig.lib.json"
     },
     {
